@@ -1,0 +1,92 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-18 13:13:59,327 [    INFO] Validating 59 files
+2026-12-18 13:14:12,537 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:12,895 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:13,019 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:13,459 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:13,841 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:14,147 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:14,152 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:14,221 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:15,076 [    INFO] [1/59] sub-rp260109e/sub-rp260109e_ses-rp260109e-week4_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:19,955 [    INFO] [2/59] sub-pm230927a/sub-pm230927a_ses-pm230927a-week4_ecephys.nwb: 3 issues
+2026-12-18 13:14:20,224 [    INFO] [3/59] sub-pm230927a/sub-pm230927a_ses-pm230927a-day4_ecephys.nwb: 3 issues
+2026-12-18 13:14:20,449 [    INFO] [4/59] sub-pm230927a/sub-pm230927a_ses-pm230927a-day1_ecephys.nwb: 3 issues
+2026-12-18 13:14:23,595 [    INFO] [5/59] sub-mr151217d13/sub-mr151217d13_ses-mr151217d13-week4_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:14:24,635 [    INFO] [6/59] sub-mr151217d5/sub-mr151217d5_ses-mr151217d5-day5_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:14:25,001 [    INFO] [7/59] sub-pm230927d/sub-pm230927d_ses-pm230927d-day1_ecephys.nwb: 3 issues
+2026-12-18 13:14:25,340 [    INFO] [8/59] sub-mr151217d3/sub-mr151217d3_ses-mr151217d3-day3_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:14:25,367 [    INFO] [9/59] sub-mr160223a7/sub-mr160223a7_ses-mr160223a7-week4_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:14:26,675 [    INFO] [10/59] sub-rp260120a/sub-rp260120a_ses-rp260120a-260305-day3_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:30,608 [    INFO] [11/59] sub-rp260120a/sub-rp260120a_ses-rp260120a-260303-day1_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:30,717 [    INFO] [12/59] sub-pm230927d/sub-pm230927d_ses-pm230927d-week4_ecephys.nwb: 3 issues
+2026-12-18 13:14:31,164 [    INFO] [13/59] sub-pm230927d/sub-pm230927d_ses-pm230927d-day4_ecephys.nwb: 3 issues
+2026-12-18 13:14:31,305 [    INFO] [14/59] sub-rp240813g/sub-rp240813g_ses-rp240813g-240913-day3_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:33,382 [    INFO] [15/59] sub-an240229b/sub-an240229b_ses-an240229b-week4_ecephys.nwb: 3 issues
+2026-12-18 13:14:33,551 [    INFO] [16/59] sub-an240229b/sub-an240229b_ses-an240229b-day1_ecephys.nwb: 3 issues
+2026-12-18 13:14:34,948 [    INFO] [17/59] sub-an240229b/sub-an240229b_ses-an240229b-day3_ecephys.nwb: 3 issues
+2026-12-18 13:14:38,860 [    INFO] [18/59] sub-rp240708e/sub-rp240708e_ses-rp240708e-240816-day3_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:39,185 [    INFO] [19/59] sub-rp240708e/sub-rp240708e_ses-rp240708e-240817-day4_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:40,104 [    INFO] [20/59] sub-rp240708e/sub-rp240708e_ses-rp240708e-240814-day1_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:40,322 [    INFO] [21/59] sub-mr150715b2/sub-mr150715b2_ses-mr150715b2-day3_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:14:42,553 [    INFO] [22/59] sub-mr161101a1/sub-mr161101a1_ses-mr161101a1-day1_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:14:43,777 [    INFO] [23/59] sub-rp240905g/sub-rp240905g_ses-rp240905g-241017-week4_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:44,585 [    INFO] [24/59] sub-mr160223a6/sub-mr160223a6_ses-mr160223a6-week4_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:14:44,764 [    INFO] [25/59] sub-mr150417a9/sub-mr150417a9_ses-mr150417a9-week4_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:14:44,929 [    INFO] [26/59] sub-rp240905g/sub-rp240905g_ses-rp240905g-241015-week4_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:45,317 [    INFO] [27/59] sub-mr150417b10/sub-mr150417b10_ses-mr150417b10-week4_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:14:46,825 [    INFO] [28/59] sub-rp240905g/sub-rp240905g_ses-rp240905g-241014-week4_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:49,563 [    INFO] [29/59] sub-rp240905g/sub-rp240905g_ses-rp240905g-241016-week4_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:49,716 [    INFO] [30/59] sub-pm230927e/sub-pm230927e_ses-pm230927e-day4_ecephys.nwb: 2 issues
+2026-12-18 13:14:50,120 [    INFO] [31/59] sub-pm230927e/sub-pm230927e_ses-pm230927e-day1_ecephys.nwb: 2 issues
+2026-12-18 13:14:51,483 [    INFO] [32/59] sub-rp240905h/sub-rp240905h_ses-rp240905h-241026-week4_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:51,655 [    INFO] [33/59] sub-rp240905h/sub-rp240905h_ses-rp240905h-241028-week4_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:54,035 [    INFO] [34/59] sub-pm231215b/sub-pm231215b_ses-pm231215b-day5_ecephys.nwb: 3 issues
+2026-12-18 13:14:54,248 [    INFO] [35/59] sub-rp240905h/sub-rp240905h_ses-rp240905h-241029-week4_ecephys+image.nwb: 3 issues
+2026-12-18 13:14:54,690 [    INFO] [36/59] sub-pm230927e/sub-pm230927e_ses-pm230927e-week4_ecephys.nwb: 3 issues
+2026-12-18 13:14:57,566 [    INFO] [37/59] sub-mr150617d3/sub-mr150617d3_ses-mr150617d3-day4_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:14:58,847 [    INFO] [38/59] sub-rp260109e/sub-rp260109e_ses-rp260109e-week4_ecephys+image/29c0e489-7449-4de9-a045-175eb5c6f342_external_file_0.mp4: OK
+2026-12-18 13:15:01,952 [    INFO] [39/59] sub-mr150617d2/sub-mr150617d2_ses-mr150617d2-day3_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:15:03,472 [    INFO] [40/59] sub-an240229a/sub-an240229a_ses-an240229a-week4_ecephys.nwb: 3 issues
+2026-12-18 13:15:03,513 [    INFO] [41/59] sub-mr150715b1/sub-mr150715b1_ses-mr150715b1-day1_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:15:03,676 [    INFO] [42/59] sub-rp260120a/sub-rp260120a_ses-rp260120a-260303-day1_ecephys+image/0d9f44f1-3d48-4969-b01a-c388e1da3f05_external_file_0.mp4: OK
+2026-12-18 13:15:03,862 [    INFO] [43/59] sub-rp260120a/sub-rp260120a_ses-rp260120a-260305-day3_ecephys+image/9dcd8b74-54e9-4032-bbdc-1552a87cb860_external_file_0.mp4: OK
+2026-12-18 13:15:07,263 [    INFO] [44/59] sub-an240229a/sub-an240229a_ses-an240229a-day3_ecephys.nwb: 3 issues
+2026-12-18 13:15:07,276 [    INFO] [45/59] sub-mr161027a1/sub-mr161027a1_ses-mr161027a1-day1_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:15:07,570 [    INFO] [46/59] sub-an240229a/sub-an240229a_ses-an240229a-day1_ecephys.nwb: 3 issues
+2026-12-18 13:15:08,048 [    INFO] [47/59] sub-mr171201e6/sub-mr171201e6_ses-mr171201e6-week4_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:15:08,131 [    INFO] [48/59] sub-rp240813g/sub-rp240813g_ses-rp240813g-240913-day3_ecephys+image/ee4bf734-97c6-41a3-bd14-9fbd1df83ec4_external_file_0.mp4: OK
+2026-12-18 13:15:08,225 [    INFO] [49/59] sub-rp240708e/sub-rp240708e_ses-rp240708e-240814-day1_ecephys+image/2092cc47-389d-4775-b290-5524280ac0bc_external_file_0.mp4: OK
+2026-12-18 13:15:08,309 [    INFO] [50/59] sub-rp240708e/sub-rp240708e_ses-rp240708e-240816-day3_ecephys+image/9f4ac53b-0d59-43d9-8b35-f779126856e6_external_file_0.mp4: OK
+2026-12-18 13:15:08,391 [    INFO] [51/59] sub-rp240708e/sub-rp240708e_ses-rp240708e-240817-day4_ecephys+image/e65ab08c-3ae0-421f-9327-3d39a26c0c01_external_file_0.mp4: OK
+2026-12-18 13:15:08,487 [    INFO] [52/59] sub-rp240905g/sub-rp240905g_ses-rp240905g-241014-week4_ecephys+image/262d49c2-ea4e-41e9-808b-9f154b7621e2_external_file_0.mp4: OK
+2026-12-18 13:15:10,321 [    INFO] [53/59] sub-mr171201a7/sub-mr171201a7_ses-mr171201a7-week4_ecephys+ogen.nwb: 4 issues
+2026-12-18 13:15:10,403 [    INFO] [54/59] sub-rp240905g/sub-rp240905g_ses-rp240905g-241016-week4_ecephys+image/f1d1487e-3026-4630-b241-a77eecf37c6e_external_file_0.mp4: OK
+2026-12-18 13:15:10,498 [    INFO] [55/59] sub-rp240905g/sub-rp240905g_ses-rp240905g-241015-week4_ecephys+image/4b34557e-5299-43d9-b0e4-39d93b188af7_external_file_0.mp4: OK
+2026-12-18 13:15:10,593 [    INFO] [56/59] sub-rp240905g/sub-rp240905g_ses-rp240905g-241017-week4_ecephys+image/06db9310-2ca2-4101-8e04-f9dee60933fa_external_file_0.mp4: OK
+2026-12-18 13:15:10,684 [    INFO] [57/59] sub-rp240905h/sub-rp240905h_ses-rp240905h-241028-week4_ecephys+image/30e0e132-c8a5-48ee-9688-fd5408a85bc9_external_file_0.mp4: OK
+2026-12-18 13:15:10,777 [    INFO] [58/59] sub-rp240905h/sub-rp240905h_ses-rp240905h-241026-week4_ecephys+image/6fa20dad-e9ac-4afb-9577-d04389d899af_external_file_0.mp4: OK
+2026-12-18 13:15:10,870 [    INFO] [59/59] sub-rp240905h/sub-rp240905h_ses-rp240905h-241029-week4_ecephys+image/6616e48b-1664-4dfc-b420-a2a1a1362419_external_file_0.mp4: OK
+2026-12-18 13:15:12,599 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 207
+By severity:
+  ERROR: 14
+  WARNING: 134
+  INFO: 59
+By validator:
+  nwbinspector: 148
+  dandi: 59
+By standard:
+  N/A: 148
+  DANDI-LAYOUT: 59
+2026-12-18 13:15:12,599 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.13.56Z-4031.log
+2026-12-18 13:15:13,678 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.15.13Z-16157.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
